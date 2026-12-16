@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+anaconda_projects/
+*.zip
+fraud_dataset.csv
+transactions_for_dashboard.csv
+_pycache_/
+.venv/
+venv/
+.env
+.igitignore
