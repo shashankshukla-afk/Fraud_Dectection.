@@ -55,3 +55,6 @@ Dashboard Features
 Important Note
 
 This project is a Proof of Concept (POC). Risk scores and warning signals are intended to support human review. The system does not automatically block transactions or confirm fraud.
+
+TO USE THE WEB APP.
+https://frauddectection-ecb3mw4qsa4hyguwuaqsjc.streamlit.app/
